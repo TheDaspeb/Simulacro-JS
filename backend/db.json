@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@admin.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Daniel",
+      "email": "Daniel@mail.com",
+      "password": "123456",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Hamburguesa",
+      "price": 15000,
+      "image": "burger.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Papas Fritas",
+      "price": 6000,
+      "image": "fries.jpg"
+    }
+  ],
+  "orders": []
+}

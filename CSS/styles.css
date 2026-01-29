@@ -1,0 +1,78 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+}
+
+form {
+    width: 400px;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.301);
+}
+
+form img {
+    display: block;
+    margin: 0 auto 20px;
+    width: 100px;
+}
+
+form input{
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid grey;
+    font-size: 16px;
+
+}
+
+form label {
+    font-size: 14px;
+    color: #1b1b1b;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    background: rgb(38, 219, 38);
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+form button:hover {
+    background: rgb(38, 255,38)
+}
+
+h1,p {
+    text-align: center;
+    align-items: center;
+}
+
+p {
+    color: lightslategray;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 1px solid black;
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+}
